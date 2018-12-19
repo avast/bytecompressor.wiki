@@ -1,1 +1,1 @@
-Welcome to the bytecompressor wiki! By: MOHAMMED ISRAIL
+Welcome to the bytecompressor wiki!
